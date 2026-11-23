@@ -1,0 +1,57 @@
+[
+  {
+    "propertyId": "20395536",
+    "url": "https://www.onthemarket.com/details/20395536/",
+    "title": "2 bedroom flat for sale",
+    "propertyType": "Flat",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "price": "£350,000",
+    "priceValue": 350000,
+    "priceQualifier": null,
+    "address": "Balham High Road, London",
+    "latitude": 51.438081,
+    "longitude": -0.157081,
+    "features": [
+      "Tenure: Leasehold (77 years remaining)",
+      "Two double bedrooms",
+      "Two bathrooms",
+      "Allocated parking space"
+    ],
+    "addedOrReduced": "Added > 14 days",
+    "isReduced": false,
+    "agentName": "Barnard Marcus - Tooting",
+    "agentPhone": "020 4645 1719",
+    "agentUrl": "https://www.onthemarket.com/agents/branch/barnard-marcus-tooting/",
+    "searchType": "for-sale",
+    "position": 1,
+    "scrapedAt": "2026-11-21T16:00:27.337Z"
+  },
+  {
+    "propertyId": "19948144",
+    "url": "https://www.onthemarket.com/details/19948144/",
+    "title": "1 bedroom flat for sale",
+    "propertyType": "Flat",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "price": "£225,000",
+    "priceValue": 225000,
+    "priceQualifier": "Offers in excess of",
+    "address": "Warton Road, LONDON, London, E15",
+    "latitude": 51.536757,
+    "longitude": -0.007762,
+    "features": [
+      "Tenure: Leasehold (106 years remaining)",
+      "Nearest station 0.3mi.",
+      "Nearest school 0.1mi."
+    ],
+    "addedOrReduced": "Reduced today",
+    "isReduced": true,
+    "agentName": "Bairstow Eves - Leytonstone",
+    "agentPhone": "020 4645 2930",
+    "agentUrl": "https://www.onthemarket.com/agents/branch/bairstow-eves-leytonstone/",
+    "searchType": "for-sale",
+    "position": 5,
+    "scrapedAt": "2026-11-21T16:00:27.347Z"
+  }
+]
