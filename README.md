@@ -32,7 +32,7 @@ run = client.actor("rel8ble/onthemarket-scraper").call(run_input={
     "searchType": "for-sale",        # or "to-rent", "new-homes"
     "maxResultsPerSearch": 60,
 })
-for p in client.dataset(run["defaultDatasetId"]).iterate_items():
+for p in client.dataset(run.default_dataset_id).iterate_items():
     print(p["priceValue"], p["bedrooms"], p["address"], p["agentPhone"])
 ```
 

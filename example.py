@@ -31,7 +31,7 @@ def main() -> None:
         "searchType": "to-rent" if args.rent else "for-sale",
         "maxResultsPerSearch": args.max,
     })
-    items = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+    items = list(client.dataset(run.default_dataset_id).iterate_items())
     print(f"{len(items)} properties")
 
     # Median price per bedroom count, and the listings reduced recently.
